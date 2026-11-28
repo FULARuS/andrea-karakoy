@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Andrea Karaköy — Cocktails and live music in a 160-year-old building</title>
+<meta name="description" content="Bar and kitchen on Mumhane Caddesi in a restored 19th-century building: cocktails made to your taste, beer, nachos, live music and DJ nights. Open from early afternoon until 4 at night on weekends.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+:root{--bg:#14100c;--bg-alt:#1c1611;--fg:#f6ecdc;--muted:#bfae95;--card:#221b14;--line:rgba(246,236,220,.12);--accent:#e8a33d;--on-accent:#1a1005;--accent-soft:rgba(232,163,61,.15);--nav-bg:rgba(20,16,12,.88);--radius:8px;--font-display:'Abril Fatface',Georgia,serif;--font-body:'Karla',system-ui,sans-serif;--display-weight:400;--display-tracking:0}
+.hero{--hero-overlay:linear-gradient(180deg,rgba(10,7,4,.55),rgba(10,7,4,.08) 40%,rgba(10,7,4,.92))}
+.hero h1{max-width:13ch;font-size:clamp(46px,7vw,100px)}
+.hl-accent{color:var(--accent)}
+.brand b{color:var(--accent)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{border-radius:var(--radius);overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.feat .ph{aspect-ratio:4/3;overflow:hidden}
+.feat .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.feat:hover .ph img{transform:scale(1.06)}
+.feat-body{padding:26px}
+.feat h3{font-size:26px}
+.feat p{color:var(--muted);font-size:15.5px;margin-top:8px}
+.item-name small{display:block;font-weight:500;color:var(--muted);font-size:13.5px}
+.review-feature{--feature-bg:linear-gradient(135deg,#e8a33d,#c4452f);--feature-fg:#1a1005}
+.chat{--bubble-in:#2a2119}
+.marquee{background:var(--accent);color:var(--on-accent);border:0}
+.marquee-track span::after{color:var(--on-accent)}
+.hl-accent{color:#ffc46b}
+@media(max-width:960px){.feats{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-phone="905323553998" data-hours='["14:00-01:30", "14:00-01:30", "14:00-02:00", "14:00-01:30", "13:00-04:00", "13:00-04:00", "14:00-01:00"]'>
+
+<header class="nav">
+  <div class="container">
+    <a href="#top" class="brand">Andrea<small>Karaköy · bar &amp; live music</small></a>
+    <nav class="nav-links">
+      <a href="#about" data-i18n="nav.about">The place</a>
+      <a href="#menu" data-i18n="nav.menu">Menu</a>
+      <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+      <a href="#visit" data-i18n="nav.visit">Find us</a>
+    </nav>
+    <div class="lang"><button data-lang="en">EN</button><button data-lang="tr">TR</button><button data-lang="ru">RU</button><button data-lang="ar">AR</button></div>
+    <a class="btn btn-primary btn-sm btn-nav" data-wa="main"><i data-icon="wa"></i><span data-i18n="cta.main.short">Book a table</span></a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-media"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdfTdaHNDzD9ssM_bgvFY7PrtXfiV3ziUL0qo8WQ6ptQ2laZJheGg1rZ-Ip2EenPd4N0lYOcPqqUgeXkvgMNMgxuVqfqChqyFllMN0D-RbXlbBdP-NwybS-LgcePw0rk6RzscWQqA=w2200" alt="Inside Andrea&#x27;s restored historic building"></div>
+  <div class="container hero-content">
+    <span data-i18n="hero.eyebrow" class="eyebrow">Mumhane Caddesi · Karaköy</span>
+    <h1 data-i18n="hero.h1" style="margin-top:20px">Old stone walls, <span class="hl-accent">a band on</span> and a cocktail made for you.</h1>
+    <p data-i18n="hero.lead" class="lead">A bar inside a restored building that's over 160 years old. Afternoons are quiet with a beer and good music, evenings bring live bands and DJs, and the bartender will mix something that isn't on the menu.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" data-wa="main"><i data-icon="wa"></i><span data-i18n="cta.main">Book a table for tonight</span></a>
+      <a class="btn btn-ghost" href="#menu"><span data-i18n="cta.menu">See the menu</span><i data-icon="arrow"></i></a>
+    </div>
+    <div class="hero-meta">
+      <span class="pill"><span class="stars" data-stars="4"></span> 4.3 · <span data-i18n="hero.reviews">447 Google reviews</span></span>
+      <span class="pill"><i data-icon="music"></i><span data-i18n="hero.pill2">Live music</span></span>
+      <span class="pill" data-status></span>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Cocktails</span><span>Live music</span><span>DJ nights</span><span>Happy hour</span><span>Beer</span><span>Nachos</span><span>A 160-year-old building</span><span>Cocktails</span><span>Live music</span><span>DJ nights</span><span>Happy hour</span><span>Beer</span><span>Nachos</span><span>A 160-year-old building</span></div></div>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="about.eyebrow" class="eyebrow">What guests remember</span><h2 data-i18n="about.h2">New stories in a very old building</h2><p data-i18n="about.p">107 reviews mention the friendly staff, 84 the cocktails. Guests say the building itself gives the place its character.</p></div>
+    <div class="feats"><article class="feat reveal d0"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLflp08iNXBWZXv9JHoyUu5SuUBvShmESwXaUDClxKsHwMYhgxiJgAB-O6CMGFN3wLf9W8HdRrPATHpw8CjrJnjV8Y_p-C_r-rC2__kbWxxrv5l68_4P82vlRsnhWm7nTMkKB9BDDkdCtOwf=w900" alt="Cocktails on the bar" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.1h">The cocktails</h3><p data-i18n="f.1p">House recipes, classics, or tell the bartender what you like and get something of your own.</p></div></article><article class="feat reveal d1"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLeAiWRCa-XiSD0VStRO6GKokZ2XNVUWz6tZZmOQ1svuXD8KJp7Xo8CbYvf4jpt6GG01aRbaqIeK75RZeHso0R7kjz74c3WXacWCZ9tKVYi7lqCI7wA-F2wQBopHh4GwRaEPYHNbKXwv078=w900" alt="Live music" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.2h">The music</h3><p data-i18n="f.2p">Live bands and DJ nights, 30 reviews talk about it. Ask us who's on this week.</p></div></article><article class="feat reveal d2"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLeXeIVERYcaHt-x-8Ez_ujLeKv_h8qHgeROu9DNMvPYSrzjATKz35HB6yN8WlpS_uzUWbdxAa8-7VC7e4WtK6PUOv6zGjpgTvzK1gtwx4B7mFruqTZmra6p0H64J6rRuQak-Csd0w=w900" alt="Old stone walls and a chandelier" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.3h">The building</h3><p data-i18n="f.3p">Restored stone walls, chandeliers and staircases. Built more than 160 years ago.</p></div></article></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container chat-wrap">
+    <div class="section-head reveal"><span data-i18n="chat.eyebrow" class="eyebrow">Before you come</span><h2 data-i18n="chat.h2">What people ask us</h2><p data-i18n="chat.p">The usual questions, answered the way we'd answer on WhatsApp.</p></div>
+    <div class="chat reveal d2">
+      <div class="chat-head"><span class="av">AK</span><div><b>Andrea Karaköy</b><small data-i18n="chat.st">on WhatsApp</small></div></div>
+      <div class="chat-body"><div class="msg in"><span data-i18n="q1">Is there live music tonight?</span><i>15:10</i></div><div class="msg out"><span data-i18n="a1">Send the date and we'll tell you who's playing and when.</span><i>15:11</i></div><div class="msg in"><span data-i18n="q2">When is happy hour?</span><i>19:50</i></div><div class="msg out"><span data-i18n="a2">Message us and we'll send today's happy hour times.</span><i>19:51</i></div><div class="msg in"><span data-i18n="q3">Do you serve food?</span><i>17:30</i></div><div class="msg out"><span data-i18n="a3">Yes: nachos, fried courgette, plates to share. Good with a drink.</span><i>17:31</i></div><div class="msg in"><span data-i18n="q4">How late are you open?</span><i>22:40</i></div><div class="msg out"><span data-i18n="a4">Until 4 at night on Friday and Saturday, around 1–2 on other days.</span><i>22:41</i></div></div>
+      <div class="chat-foot"><span data-i18n="chat.foot">Your question…</span><a class="btn btn-wa btn-sm" data-wa="main"><i data-icon="wa"></i><span data-i18n="chat.send">Ask on WhatsApp</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="container" data-tabs>
+    <div class="section-head reveal"><span data-i18n="menu.eyebrow" class="eyebrow">Menu</span><h2 data-i18n="menu.h2">Cocktails first, food to share</h2><p data-i18n="menu.p">Prices are on the menu at the table. Ask on WhatsApp and we'll send it over.</p></div>
+    <div class="tabs reveal"><button class="tab active" data-tab="m0">Cocktails</button><button class="tab" data-tab="m1">Beer &amp; wine</button><button class="tab" data-tab="m2">Kitchen</button></div>
+    <div class="panel active" data-panel="m0"><div class="item"><div class="item-top"><span class="item-name">House cocktails<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Made to your taste<small></small></span></div><p class="item-desc">Tell the bartender what you like.</p></div><div class="item"><div class="item-top"><span class="item-name">Black Russian<small></small></span></div></div></div><div class="panel" data-panel="m1"><div class="item"><div class="item-top"><span class="item-name">Draft and bottled beer<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Wine<small>By the glass or bottle</small></span></div></div></div><div class="panel" data-panel="m2"><div class="item"><div class="item-top"><span class="item-name">Nachos<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Fried courgette<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Fish wrap<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Plates to share<small></small></span></div></div></div>
+    <p class="menu-note"><i data-icon="chat"></i><span data-i18n="menu.note">Not on the menu? Ask the bartender.</span></p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="gal.eyebrow" class="eyebrow">Gallery</span><h2 data-i18n="gal.h2">From guests' cameras</h2></div>
+    <div class="gallery reveal" style="columns:3 260px"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLerflCuhmS-0ueKPP_fFJ0VXGc_Vq8icDvf5zeogN3PN7W0Y5Dj_1ksVvoxRl15dzPzy93kWtBvA9cumlp9_UxIAkRnW_A_yThAdwaDXgZ8dlMauqjPSlU2H7rA1IxHCufxDqnxYG_2xgH1=w800" alt="Andrea Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLeypItqvgby65hG_hlO9WbIOFtHtUK66LKin-rQsW18ljmopi6mM7X6dxHZZY4_12zUNO7_tmEPd_NYMmQTtsGm_UwSHeNGCQYMhg2RcnI35j-PbAuCq-_mHwuSdjvaEs70-twhRZMF1OFf=w800" alt="Andrea Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfMxFL98bXjqHeCAqbfWL3KKv9SuYI0bsJg7GlltQaCVyjxhocKn1zxq7Id36U_i8xO198ZENsh9xKsoRTlAiGjOonqqU3ZorO_6qgwiCtG9N_YpLY1kfwlxqjDYFMu4MuDKG5c6AGfRrDy=w800" alt="Andrea Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLd236OT6gqfw-7AHmtpW9Yi_LJuIg3pESFANZXMjJS7O4QPmjbI2eT5tkWaO_fQgLvwEorXSGcyY5yiqFsnGsw3_hxEFYJCHCngFhRoTtOr2lQ7o5VtduFud3ixVt1y75dAIX5E=w800" alt="Andrea Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcyAZov1VOigm4rEO3xzp2t5pylUssmeqJCz5XF7HhoM-JAlu5qIMBBP8wPSLOkQmR9_-D_lS0MSJPe9od3ufYT2qVct9R9A4DD810szxQIlxn93dwnA_RCJrysl7m9tFlsbaF-bw=w800" alt="Andrea Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfVK2yYrmcoAg4oZPc5AvpWty4u7aM-yK7VFc0SCTyZxtcC9IxtWyq6fgu2nQCR4TTD-0MN7sdKgik75q9i_q_qRBtOCPJyl2DMA2jEJxUmJ9_JomIoH_nCo8ajVIXpIYD-SjE=w800" alt="Andrea Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfPnX4sdrpBIDJVAceoxNMaticGD2JaWfIv_nraPDjhiMyQBgMT6BrnNTYwLanQ6Sejsuqq7-6nP3HUoNbJ9_Y7vFpY8dX2eFRUEAfwTD4x8keckKr8l_yc8eKtKNW7TvZeaFJE=w800" alt="Andrea Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfmgZVQSlRlR3nCHMJ5peccWkyg_cO52aeHcGNOx9fpmUJfARRvDDEZ9GCe9AY6sUxpQBjg3XOQjs0-qYdNn6CmOimtrxRIchGCGUW4p98nsKEfIlYTYyKWqWoXb5WTR1KgKB7TyjKzOmk=w800" alt="Andrea Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfoG3ZSPqa-whr04Y68TyGXHAw9TF68vWa0PJHaJNjQtHQcgBkgP9BquvYbaiYdW2sC2tWrIOHOqRw2Upg9IdnLVO4HrM9abmww3pHTF3batfO-OBWvTV0TnFcauBgVBF1nbt_U=w800" alt="Andrea Karaköy" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="rev.eyebrow" class="eyebrow">Guests about us</span><h2 data-i18n="rev.h2">“The building itself gave the place a unique character”</h2><p data-i18n="rev.p">Real Google reviews. If a guest wrote in another language, we translated it.</p></div>
+    <div class="reviews-top">
+      <div class="review-feature reveal">
+        <blockquote data-i18n="rv.1">“Very fun and entertaining place, I honestly loved it. What I liked most was the vibe: the building itself and the interior design gave the place a unique character and great energy.”</blockquote>
+        <footer><span class="avatar" style="background:rgba(0,0,0,.15);color:inherit">E</span><span>Elham H.<span class="meta" style="color:inherit;opacity:.8">★★★★★ · <span data-i18n="from.en">Google</span></span></span></footer>
+      </div>
+      <div class="score reveal d2">
+        <div style="display:flex;align-items:center;gap:14px"><span class="score-big">4.3</span><span><span class="stars" data-stars="4"></span><span data-i18n="hero.reviews" class="meta">447 Google reviews</span></span></div>
+        <div class="bars"><div class="bar">5<i><b data-w="100"></b></i>341</div><div class="bar">4<i><b data-w="6"></b></i>19</div><div class="bar">3<i><b data-w="4"></b></i>14</div><div class="bar">2<i><b data-w="4"></b></i>13</div><div class="bar">1<i><b data-w="18"></b></i>60</div></div>
+        <p class="meta" style="margin-bottom:12px" data-i18n="rev.topics">What guests mention most</p>
+        <div class="chips"><span class="chip"><span data-i18n="ch.1">friendly staff</span><em>107</em></span><span class="chip"><span data-i18n="ch.2">cocktails</span><em>84</em></span><span class="chip"><span data-i18n="ch.3">live music</span><em>30</em></span><span class="chip"><span data-i18n="ch.4">beer</span><em>29</em></span><span class="chip"><span data-i18n="ch.5">happy hour</span><em>12</em></span><span class="chip"><span data-i18n="ch.6">historic atmosphere</span><em>10</em></span></div>
+        <a class="g-link" href="https://www.google.com/maps/search/?api=1&query=Andrea%20Karak%C3%B6y" target="_blank" rel="noopener"><i data-icon="google"></i><span data-i18n="rev.all">All reviews on Google</span><i data-icon="arrow"></i></a>
+      </div>
+    </div>
+    <div class="review-grid"><article class="review reveal d0"><div class="stars" data-stars="5"></div><p data-i18n="rv.2">We were happy both times we came, <span class="hl">and both times the staff were very attentive.</span> The live music was really good, and the cocktails were great.</p><footer><span class="avatar">M</span><span>Melis<span class="meta" data-i18n="from.tr">Google</span></span></footer></article><article class="review reveal d1"><div class="stars" data-stars="5"></div><p data-i18n="rv.3">A great place, we loved it. <span class="hl">The bartender made cocktails off the menu to our wishes</span>, and the staff are very friendly and helpful.</p><footer><span class="avatar">K</span><span>Ksenia S.<span class="meta" data-i18n="from.ru">Google</span></span></footer></article><article class="review reveal d2"><div class="stars" data-stars="5"></div><p data-i18n="rv.4">A beautiful bar in a lovingly restored historic building. <span class="hl">We ended up here by chance and had a wonderful evening</span> with good live music and very warm service.</p><footer><span class="avatar">L</span><span>Lukas S.<span class="meta" data-i18n="from.de">Google</span></span></footer></article><article class="review reveal d0"><div class="stars" data-stars="5"></div><p data-i18n="rv.5">The staff were very friendly and the cocktails delicious. <span class="hl">If you want great live music or good DJ sets, this is your best choice in Karaköy.</span></p><footer><span class="avatar">Y</span><span>Yagmur<span class="meta" data-i18n="from.ar">Google</span></span></footer></article></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div><h2 data-i18n="cta2.h">Live music tonight?</h2><p data-i18n="cta2.p">Send the time and how many of you. We'll keep a table and tell you who's playing.</p></div>
+      <a class="btn" style="background:var(--on-accent);color:var(--accent)" data-wa="group"><i data-icon="wa"></i><span data-i18n="cta.write">Message us</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="visit">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="visit.eyebrow" class="eyebrow">Find us</span><h2 data-i18n="visit.h2">Mumhane Caddesi 39</h2><p data-i18n="visit.p">In Karaköy, a few minutes from the tram stop, the waterfront and the Galata Bridge.</p></div>
+    <div class="visit">
+      <div class="map reveal"><iframe title="Andrea Karaköy on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Andrea%20Karak%C3%B6y%2C%20Mumhane%20Cd.%2039%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul&z=17&output=embed"></iframe></div>
+      <div class="info reveal d2">
+        <h3>Andrea Karaköy</h3>
+        <div class="info-row"><i data-icon="pin"></i><span>Kemankeş Karamustafa Paşa, Mumhane Cd. No:39 D:B, 34425 Beyoğlu / İstanbul</span></div>
+        <div class="info-row"><i data-icon="phone"></i><a href="tel:+905323553998" dir="ltr">+90 532 355 39 98</a></div>
+        <div class="info-row"><i data-icon="clock"></i><span data-status></span></div>
+        <table class="hours"><tbody data-hours-table></tbody></table>
+        <div class="btns">
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=Andrea%20Karak%C3%B6y%2C%20Mumhane%20Cd.%2039%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul" target="_blank" rel="noopener"><i data-icon="map"></i><span data-i18n="cta.route">Get directions</span></a>
+          <a class="btn btn-wa btn-sm" data-wa="main"><i data-icon="wa"></i>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <a href="#top" class="brand">Andrea<small>Karaköy · bar &amp; live music</small></a>
+    <span>© <span data-year></span> Andrea Karaköy · Mumhane Cd. No:39, Karaköy</span>
+  </div>
+</footer>
+
+<nav class="mbar">
+  <a href="tel:+905323553998"><i data-icon="phone"></i><span data-i18n="m.call">Call</span></a>
+  <a class="wa" data-wa="main"><i data-icon="wa"></i>WhatsApp</a>
+  <a href="#visit"><i data-icon="pin"></i><span data-i18n="m.map">Map</span></a>
+</nav>
+
+<script src="i18n.js"></script>
+<script src="shared/site.js"></script>
+</body>
+</html>
